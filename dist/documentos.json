@@ -1,0 +1,24 @@
+{
+  "documentos": [
+    {
+      "codigo": "OC",
+      "nombre": "Orden de compra"
+    },
+    {
+      "codigo": "EC",
+      "nombre": "Entrada de mercadería compra"
+    },
+    {
+      "codigo": "FC",
+      "nombre": "Factura de acreedores"
+    },
+    {
+      "codigo": "SM",
+      "nombre": "Salida de mercadería inventario"
+    },
+    {
+      "codigo": "CS",
+      "nombre": "Contabilización de stock"
+    }
+  ]
+}
